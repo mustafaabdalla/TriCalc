@@ -1,0 +1,5 @@
+{
+  "name": "TriCalc",
+  "description": "A streamlined, aesthetically pleasing calculator focused on the three fundamental operations: addition, subtraction, and multiplication.",
+  "requestFramePermissions": []
+}
